@@ -1,0 +1,12 @@
+{
+  "name": "ghostbrowser-desktop",
+  "version": "1.0.0",
+  "description": "GhostBrowser Electron Desktop Shell",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.2.0"
+  }
+}
